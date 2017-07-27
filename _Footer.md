@@ -1,1 +1,1 @@
-David Rengifo 2017 (c) Derechos Reservados. Orgullosamente respaldado por: eRa5.
+David Rengifo 2017 (c) Derechos Reservados &middot; Orgullosamente respaldado por: eRa5.
