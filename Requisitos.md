@@ -1,4 +1,4 @@
-## Requisitos:
+Para el funcionamiento de la aplicación debemos haber cubierto los siguientes requisitos:
 
 - Crear base de datos con el script create_table.sql
 - Cargar los examenes en el catalogo
