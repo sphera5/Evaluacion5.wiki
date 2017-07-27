@@ -1,5 +1,3 @@
-## Configurando la aplicacion
-
 La aplicacion no esta preparada para ser configurada de manera dinamica. 
 Las configuraciones deben realizarse previas a la compilacion, empaquetado y despliegue,
 ajustando los valores en la clase: mx.rengifo.evaluacion.util.Constante
